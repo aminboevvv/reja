@@ -25,13 +25,18 @@ app.set("view engine", "ejs"); //BSSR: backendda front-end ni qurish(backend ser
 // app.get("/gift", function (req, res) {
 //   res.end(`<h1>Siz sovg'alar bo'limidasiz</h1>`);
 // });
-//"REJA" da qo'shilgan yangi item shu yerga kelib tushishi uchun yozilgan kod:
+//"REJA" da qo'shilgan yangi item shu yerga kelib tushishi uchun yozilgan kod
+//   console.log(req.body); bu req ni faqat body qismini oladi
+//res.end, res.render, res.json
+
 app.post("/create-item", (req, res) => {
-  //   console.log(req.body); bu req ni faqat body qismini oladi
-  console.log(req);
-  res.json({ test: "success" }); //res.end, res.render, res.json
-}); //GET/POST
+  console.log(req.body);
+  res.json({ test: "success" });
+});
+
+//GET/POST
 //http req has 3 parts, starting part(url part), authetication header part, body part
+
 app.get("/", function (req, res) {
   res.render("xarid");
 });
