@@ -7,7 +7,7 @@ const http = require("http");
 // bu yerda expressga kirib kelayotgan ma'lumotlarga bog'liq kodlar yoziladi
 app.use(express.static("public"));
 app.use(express.json()); // bu kirib kelayotgan j.son formatdagi data ni object holatiga o'tkazib beradi.
-app.use(express.urlencoded({ extended: true })); //bu true bo'lsa formdan kelgan narsani qabul qilib oladi, otherwise ignore qiladi.
+app.use(express.urlencoded({ extended: true }));
 
 // :2 Session code
 
