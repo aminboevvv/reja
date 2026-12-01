@@ -1,0 +1,39 @@
+{
+  "name": "Steve",
+  "profession": "Software Engineer",
+  "age": 20,
+  "residence": "S.Korea",
+  "address": "S.Korea, Ulsan",
+  "languages": ["Uzbek", "Korean", "English"],
+  "skills": ["HTML", "CSS", "JS", "NdeJS", "Python"],
+  "extra-skills": [
+    "Bootsrtap, Materialize",
+    "Styling, Sass",
+    "Django, Flask",
+    "GIT Knowledge"
+  ],
+  "work_place": "IT Company",
+  "service_desc": "Amet minim mollit non deserunt ullamco est sit aliqua doplor do amet sint. Velit officia consequat",
+  "about_me": "Lorem Ipsum dollar sit amet, consectetur adipiscing elit. Et, volutpat feugiat placerat labortis",
+  "city": "Denau",
+  "title": ["Flower", "Seedlings", "Gardner", "Old", "New"],
+  "flower_desc": [
+    "What is a Flower?",
+    "What is a Seedling?",
+    "Who is. aGardner?"
+  ],
+  "flower_name": [
+    "Tulip",
+    "Dafffodil",
+    "Poppy",
+    "Sunflower",
+    "Blueabell",
+    "Rose",
+    "Snowdrop",
+    "Cherry",
+    "Blossom"
+  ],
+  "famous_price": ["15$", "25$", "125$", "35$", "22$", "19$", "9$"],
+  "famous_words": ["world is Beautiful with Flowers"],
+  "famous_name": ["Steve Jobs"]
+}
