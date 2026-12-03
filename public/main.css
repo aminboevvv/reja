@@ -74,7 +74,7 @@
   margin-bottom: 29.46px;
 }
 
-.main_frame .left_frame .marginer {
+.main_frame .marginer {
   position: relative;
   width: 220px;
   height: 0px;
@@ -90,7 +90,46 @@
   width: 221px;
   height: 126px;
   margin-left: 44px;
-  background-color: aqua;
+  /* background-color: aqua; */
+}
+
+.main_frame .left_frame .left_2-about {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-left: 47px;
+  margin-right: 37px;
+}
+
+.left_2-1,
+.left_2-2,
+.left_2-3,
+.left_2-4 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 24px;
+
+  color: #2b2b2b;
+  font-family: Inter, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+/* Yellow background only behind the labels */
+.about-label {
+  min-width: 80px;
+  padding: 0 5px;
+  box-sizing: border-box;
+  background-color: #ffb400;
+}
+
+/* Values stay uncolored and align on the right */
+.about-value {
+  text-align: right;
+  background-color: transparent;
 }
 
 .main_frame .left_frame .left_1 .left_1-2 {
@@ -116,21 +155,14 @@
   color: #282828;
 }
 
-.main_frame .left_frame .left_3 {
-  position: relative;
-  width: 220px;
-  height: 153px;
-  margin-top: 25px;
-  margin-left: 45px;
-  background-color: aqua;
-}
-
-.main_frame .left_frame .left_1 .left_1-3 {
+.main_frame .left_frame .left_1-3 {
   position: relative;
   width: 147.84px;
   height: 25.65px;
-  margin-bottom: 6.65px;
+  /* margin-bottom: 6.65px; */
   display: flex;
+  justify-content: center;
+  align-items: center;
 
   /* Paragraph Progress */
   font-family: sans-serif;
@@ -138,8 +170,7 @@
   font-weight: normal;
   font-size: 15px;
   line-height: 24px;
-  justify-content: center;
-  align-items: center;
+  /* or 160% */
   text-transform: capitalize;
   font-feature-settings:
     "call" off,
@@ -165,20 +196,99 @@
 }
 
 .icon {
-  position: relative;
   width: 25px;
   height: 25px;
   border-radius: 50%;
-  filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.25));
-  /* Yellow */
   background: #ffb400;
+
+  display: grid;
+  place-items: center;
+
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
 
 .icon-1 {
+  display: block;
+  width: 17px;
+  height: 17px;
+  object-fit: contain;
+}
+
+.main_frame .left_frame .left_3 {
   position: relative;
-  left: 29.17%;
-  right: 27.88%;
-  margin-top: 5.86px;
+  width: 220px;
+  height: 153px;
+  margin-top: 25px;
+  margin-left: 45px;
+  /* background-color: aqua; */
+}
+
+.main_frame .left_frame .left_3-title {
+  color: var(--Black, #2b2b2b);
+  /* H4 - 18px */
+  font-family: Inter;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 123.6%; /* 22.248px */
+  text-transform: capitalize;
+  margin-bottom: 15px;
+  margin-left: 47px;
+  margin-right: 163px;
+  width: 95px;
+  height: 22px;
+}
+
+.language-item {
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+}
+
+.main_frame
+  .left_frame
+  .left_3
+  .left_3-languages
+  .language-item
+  .language-heading {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+
+  color: #767676;
+  font-family: Inter, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  text-transform: capitalize;
+}
+
+.main_frame
+  .left_frame
+  .left_3
+  .left_3-languages
+  .language-item
+  .language-level {
+  color: var(--Paragraph-Font, #767676);
+  font-kerning: none;
+  font-feature-settings: "calt" off;
+  /* Paragraph Progress - 15 */
+  font-family: Inter;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 160% */
+  text-transform: capitalize;
+  margin-left: 0px;
+}
+
+.language_line-1 {
+  width: 100%;
+  height: 4px;
+  border-radius: 30px;
+  background-color: #ffb400;
 }
 
 .main_frame .left_frame .left_4 {
@@ -187,7 +297,7 @@
   height: 252px;
   margin-top: 25px;
   margin-left: 45px;
-  background-color: aqua;
+  /* background-color: aqua; */
 }
 
 .main_frame .left_frame .left_5 {
@@ -196,5 +306,5 @@
   height: 148px;
   margin-top: 25px;
   margin-left: 45px;
-  background-color: aqua;
+  /* background-color: aqua; */
 }

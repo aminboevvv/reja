@@ -61,9 +61,44 @@
             </div>
           </div>
           <div class="marginer"></div>
-          <div class="left_2"></div>
+          <div class="left_2-about">
+            <div class="left_2-1">
+              <div class="about-label">Age:</div>
+              <div class="about-value"><%= user.age %></div>
+            </div>
+
+            <div class="left_2-2">
+              <div class="about-label">Residence:</div>
+              <div class="about-value"><%= user.residence %></div>
+            </div>
+
+            <div class="left_2-3">
+              <div class="about-label">City:</div>
+              <div class="about-value"><%= user.city %></div>
+            </div>
+
+            <div class="left_2-4">
+              <div class="about-label">Address:</div>
+              <div class="about-value"><%= user.address %></div>
+            </div>
+          </div>
           <div class="marginer"></div>
-          <div class="left_3"></div>
+          <div class="left_3">
+            <div class="left_3-title">Languages</div>
+              <div class="left_3-languages">
+                <% user.languages.forEach(language => { %>
+                  <div class="language-item">
+                    <div class="language-heading">
+                      <div class="language-name"><%= language %></div>
+                           <div class="language-level">100%</div>
+                      </div>
+                      <div class="language_line">
+                        <div class="language_line-1"></div>
+                    </div>
+                  </div>
+                <% }); %>
+              </div>
+            </div>
           <div class="marginer"></div>
           <div class="left_4"></div>
           <div class="marginer"></div>
