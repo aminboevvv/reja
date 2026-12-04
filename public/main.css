@@ -345,7 +345,7 @@
   /* background-color: aqua; */
 }
 
-.left_5-title {
+.main_frame .left_frame .left_5 .left_5-title {
   color: var(--Black, #2b2b2b);
   /* H4 - 18px */
   font-family: Inter;
@@ -361,7 +361,7 @@
   height: 22px;
 }
 
-.skill-icons {
+.main_frame .left_frame .left_5 .skill-icons {
   display: flex;
   flex-direction: row;
   align-items: center;
