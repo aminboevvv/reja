@@ -83,26 +83,154 @@
             </div>
           </div>
           <div class="marginer"></div>
+
           <div class="left_3">
             <div class="left_3-title">Languages</div>
-              <div class="left_3-languages">
-                <% user.languages.forEach(language => { %>
-                  <div class="language-item">
-                    <div class="language-heading">
-                      <div class="language-name"><%= language %></div>
-                           <div class="language-level">100%</div>
-                      </div>
-                      <div class="language_line">
-                        <div class="language_line-1"></div>
-                    </div>
-                  </div>
-                <% }); %>
+            <div class="language_item">
+              <div class="language_heading">
+                <div><%= user.languages[0] %></div>
+                <div>100%</div>
+              </div>
+              <div class="language_track">
+                <div class="language_level-line" style="width: 100%"></div>
               </div>
             </div>
+
+            <div class="language_item">
+              <div class="language_heading">
+                <div><%= user.languages[1] %></div>
+                <div>80%</div>
+              </div>
+              <div class="language_track">
+                <div class="language_level-line" style="width: 80%"></div>
+              </div>
+            </div>
+
+            <div class="language_item">
+              <div class="language_heading">
+                <div><%= user.languages[2] %></div>
+                <div>60%</div>
+              </div>
+              <div class="language_track">
+                <div class="language_level-line" style="width: 60%"></div>
+              </div>
+            </div>
+          </div>
+
           <div class="marginer"></div>
-          <div class="left_4"></div>
+          <div class="left_4">
+            <div class="left_4-title">Skills</div>
+
+            <div class="skill_item">
+              <div class="skill_heading">
+                <div><%= user.skills[0] %></div>
+                <div>90%</div>
+              </div>
+              <div class="skill_track">
+                <div class="skill_level-line" style="width: 90%"></div>
+              </div>
+            </div>
+
+            <div class="skill_item">
+              <div class="skill_heading">
+                <div><%= user.skills[1] %></div>
+                <div>85%</div>
+              </div>
+              <div class="skill_track">
+                <div class="skill_level-line" style="width: 85%"></div>
+              </div>
+            </div>
+
+            <div class="skill_item">
+              <div class="skill_heading">
+                <div><%= user.skills[2] %></div>
+                <div>80%</div>
+              </div>
+              <div class="skill_track">
+                <div class="skill_level-line" style="width: 80%"></div>
+              </div>
+            </div>
+
+            <div class="skill_item">
+              <div class="skill_heading">
+                <div><%= user.skills[3] %></div>
+                <div>75%</div>
+              </div>
+              <div class="skill_track">
+                <div class="skill_level-line" style="width: 75%"></div>
+              </div>
+            </div>
+
+            <div class="skill_item">
+              <div class="skill_heading">
+                <div><%= user.skills[4] %></div>
+                <div>85%</div>
+              </div>
+              <div class="skill_track">
+                <div class="skill_level-line" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
           <div class="marginer"></div>
-          <div class="left_5"></div>
+
+          <div class="left_5">
+            <div class="left_5-title">Extra Skills</div>
+
+            <a class="link_href" href="#">
+              <div class="skill-icons">
+                <img
+                  src="/author/icon/skill-icon.svg"
+                  class="skill_icon-1"
+                  alt=""
+                />
+
+                <div class="extra_skill-title">
+                  <%= user["extra-skills"][0] %>
+                </div>
+              </div>
+            </a>
+
+            <a class="link_href" href="#">
+              <div class="skill-icons">
+                <img
+                  src="/author/icon/skill-icon.svg"
+                  class="skill_icon-1"
+                  alt=""
+                />
+
+                <div class="extra_skill-title">
+                  <%= user["extra-skills"][1] %>
+                </div>
+              </div>
+            </a>
+            <a class="link_href" href="#">
+              <div class="skill-icons">
+                <img
+                  src="/author/icon/skill-icon.svg"
+                  class="skill_icon-1"
+                  alt=""
+                />
+
+                <div class="extra_skill-title">
+                  <%= user["extra-skills"][2] %>
+                </div>
+              </div>
+            </a>
+            <a class="link_href" href="#">
+              <div class="skill-icons">
+                <img
+                  src="/author/icon/skill-icon.svg"
+                  class="skill_icon-1"
+                  alt=""
+                />
+
+                <div class="extra_skill-title">
+                  <%= user["extra-skills"][3] %>
+                </div>
+              </div>
+            </a>
+          </div>
+
           <div class="marginer"></div>
         </div>
         <div class="midd_frame"></div>
