@@ -15,10 +15,11 @@ fs.readFile("database/user.json", "utf8", (err, data) => {
 });
 
 // 1: Kirish code
-// bu yerda expressga kirib kelayotgan ma'lumotlarga bog'liq kodlar yoziladi
+
 app.use(express.static("public"));
 app.use(express.json()); // bu kirib kelayotgan j.son formatdagi data ni object holatiga o'tkazib beradi.
 app.use(express.urlencoded({ extended: true }));
+// bu yerda expressga kirib kelayotgan ma'lumotlarga bog'liq kodlar yoziladi
 
 // :2 Session code
 
@@ -39,24 +40,25 @@ app.set("view engine", "ejs"); //BSSR: backendda front-end ni qurish(backend ser
 //"REJA" da qo'shilgan yangi item shu yerga kelib tushishi uchun yozilgan kod
 //   console.log(req.body); bu req ni faqat body qismini oladi
 //res.end, res.render, res.json
-
+//GET/POST
+//http req has 3 parts, starting part(url part), authetication header part, body part
 app.post("/create-item", (req, res) => {
   // console.log(req.body);
   // res.json({ test: "success" });
 });
 
-//GET/POST
-//http req has 3 parts, starting part(url part), authetication header part, body part
 app.get("/author", (req, res) => {
   res.render("author", { user: user });
 });
 
 app.get("/", function (req, res) {
-  res.render("xarid");
+  res.render("reja");
 });
 
 const server = http.createServer(app);
 let PORT = 3000;
 server.listen(PORT, function () {
-  console.log(`The seerver is running successfully on port: ${PORT}`);
+  console.log(
+    `The seerver is running successfully on port: ${PORT}, http://localhost:${PORT}`,
+  );
 });
