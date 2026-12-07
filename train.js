@@ -1,23 +1,36 @@
-// MIT TASK-1 pastda
-function countLetter(c, pneumonoultramicroscopicsilicovolcanoconiosis) {
+//MIT TASK-2 pastda
+function countDigits() {
+  let text = "t2h3is4i5sa6na7rra8yw9ich6in2clud1esnu4mbe6rsa7ndle7tter3s";
   let count = 0;
-  for (
-    let i = 0;
-    i < pneumonoultramicroscopicsilicovolcanoconiosis.length;
-    i++
-  ) {
-    if (pneumonoultramicroscopicsilicovolcanoconiosis[i] === c) {
-      count++;
-    }
+  for (let i = 0; i < text.length; i++) {
+    if (text[i] >= "0" && text[i] <= "9") count++;
   }
+  console.log("count:", count);
   return count;
 }
 
-const result = countLetter(
-  "c",
-  "pneumonoultramicroscopicsilicovolcanoconiosis",
-);
-console.log("result:", result);
+countDigits();
+
+// MIT TASK-1 pastda
+// function countLetter(c, pneumonoultramicroscopicsilicovolcanoconiosis) {
+//   let count = 0;
+//   for (
+//     let i = 0;
+//     i < pneumonoultramicroscopicsilicovolcanoconiosis.length;
+//     i++
+//   ) {
+//     if (pneumonoultramicroscopicsilicovolcanoconiosis[i] === c) {
+//       count++;
+//     }
+//   }
+//   return count;
+// }
+
+// const result = countLetter(
+//   "c",
+//   "pneumonoultramicroscopicsilicovolcanoconiosis",
+// );
+// console.log("result:", result);
 
 //21-22-dars kodlari
 // console.log("Jack Ma maslahatlari");
