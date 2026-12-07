@@ -1,6 +1,5 @@
 //MIT TASK-2 pastda
-function countDigits() {
-  let text = "t2h3is4i5sa6na7rra8yw9ich6in2clud1esnu4mbe6rsa7ndle7tter3s";
+function countDigits(text) {
   let count = 0;
   for (let i = 0; i < text.length; i++) {
     if (text[i] >= "0" && text[i] <= "9") count++;
@@ -9,7 +8,7 @@ function countDigits() {
   return count;
 }
 
-countDigits();
+countDigits("t2h3is4i5sa6na7rra8yw9ich6in2clu5d1e4nu4mbe6rsa7nd6le7tter3s");
 
 // MIT TASK-1 pastda
 // function countLetter(c, pneumonoultramicroscopicsilicovolcanoconiosis) {
