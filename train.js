@@ -1,14 +1,30 @@
-//MIT TASK-2 pastda
-function countDigits(text) {
-  let count = 0;
-  for (let i = 0; i < text.length; i++) {
-    if (text[i] >= "0" && text[i] <= "9") count++;
+//MITASK-3 pastda
+
+function checkContent(birinchi, ikkinchi) {
+  if (birinchi.length !== ikkinchi.length) {
+    return false;
   }
-  console.log("count:", count);
-  return count;
+
+  return birinchi.split("").every(function (letter) {
+    return (
+      birinchi.split(letter).length - 1 === ikkinchi.split(letter).length - 1
+    );
+  });
 }
 
-countDigits("t2h3is4i5sa6na7rra8yw9ich6in2clu5d1e4nu4mbe6rsa7nd6le7tter3s");
+console.log(checkContent("grammarly", "yalgmrarm"));
+
+//MIT TASK-2 pastda
+// function countDigits(text) {
+//   let count = 0;
+//   for (let i = 0; i < text.length; i++) {
+//     if (text[i] >= "0" && text[i] <= "9") count++;
+//   }
+//   console.log("count:", count);
+//   return count;
+// }
+
+// countDigits("t2h3is4i5sa6na7rra8yw9ich6in2clu5d1e4nu4mbe6rsa7nd6le7tter3s");
 
 // MIT TASK-1 pastda
 // function countLetter(c, pneumonoultramicroscopicsilicovolcanoconiosis) {
