@@ -1,18 +1,66 @@
-//MITASK-3 pastda
+//MITASK-D
 
-function checkContent(birinchi, ikkinchi) {
-  if (birinchi.length !== ikkinchi.length) {
-    return false;
+const moment = require("moment");
+
+class Shop {
+  constructor(bread, noodles, coke) {
+    this.bread = bread;
+    this.noodles = noodles;
+    this.coke = coke;
+  }
+  remains() {
+    const time = moment().format("HH:mm:ss");
+    console.log(
+      `At ${time}, there are ${this.bread} breads, ${this.noodles} noodles, and ${this.coke} cokes in the shop.`,
+    );
   }
 
-  return birinchi.split("").every(function (letter) {
-    return (
-      birinchi.split(letter).length - 1 === ikkinchi.split(letter).length - 1
-    );
-  });
+  selling(product, quantity) {
+    const time = moment().format("HH:mm:ss");
+    if (product === "bread") {
+      this.bread -= quantity;
+    } else if (product === "noodles") {
+      this.noodles -= quantity;
+    } else if (product === "coke") {
+      this.coke -= quantity;
+    }
+    console.log(`At ${time}, ${quantity} ${product} sold.`);
+  }
+
+  receive(product, quantity) {
+    const time = moment().format("HH:mm:ss");
+    if (product === "bread") {
+      this.bread += quantity;
+    } else if (product === "noodles") {
+      this.noodles += quantity;
+    } else if (product === "coke") {
+      this.coke += quantity;
+    }
+    console.log(`At ${time}, ${quantity} ${product} received`);
+  }
 }
 
-console.log(checkContent("grammarly", "yalgmrarm"));
+const shop = new Shop(4, 5, 2);
+shop.remains();
+shop.selling("bread", 3);
+shop.receive("coke", 4);
+shop.remains();
+
+//MITASK-3 pastda
+
+// function checkContent(birinchi, ikkinchi) {
+//   if (birinchi.length !== ikkinchi.length) {
+//     return false;
+//   }
+
+//   return birinchi.split("").every(function (letter) {
+//     return (
+//       birinchi.split(letter).length - 1 === ikkinchi.split(letter).length - 1
+//     );
+//   });
+// }
+
+// console.log(checkContent("grammarly", "yalgmrarm"));
 
 //MIT TASK-2 pastda
 // function countDigits(text) {
