@@ -11,13 +11,22 @@
       crossorigin="anonymous"
     />
   </head>
-  <body style="background-color: #b8bbd1">
-    <div class="container">
-      <h1 class="display-4 text-center py-1">REJA VA MAQSADLAR</h1>
+  <body style="background-color: #F7F8FA;  margin: 20px; color: #1f2937; font-family: Verdana, Geneva, Tahoma, sans-serif;">
+            <div class="container">
+              <h1 class="display-4 text-center py-1" style="margin: 0;
+          font-size: clamp(2rem, 5vw, 3rem);
+          letter-spacing: -0.04em; font-weight: bold;">REJA VA MAQSADLAR</h1>
 
       <div class="jumbotron p-3 shadow-sm">
         <form id="create-form" action="/create-item" method="POST">
-          <div class="d-flex align-items-center">
+          <div class="d-flex align-items-center" style="display: flex;
+                  gap: 12px;
+                  margin: 32px 0;
+                  padding: 16px;
+                  background: #fff;
+                  border: 1px solid #e5e7eb;
+                  border-radius: 16px;
+                  box-shadow: 0 8px 24px rgb(15 23 42 / 6%);">
             <input
               id="create-field"
               name="reja"
@@ -25,9 +34,13 @@
               autocomplete="off"
               class="form-control mr-3"
               type="text"
-              style="flex: 1"
+              style="flex: 1;  min-width: 0;
+                      padding: 14px 16px;
+                      border: 1px solid #d1d5db;
+                      border-radius: 10px;
+                      font: inherit;"
             />
-            <button class="btn btn-primary" style="border-radius: 20px">
+            <button class="btn btn-primary" style="border-radius: 20px;">
               Yangi Reja Qo'shish
             </button>
           </div>
@@ -38,7 +51,7 @@
         <% items.map(function(item) {%>
           <li
           class="list-group-item list-group-item-info d-flex align-items-center justify-content-between"
-        >
+         style="background-color: lightgreen; margin: 10px;">
           <span class="item-text"><%=item.reja%></span>
           <div>
             <button data-id="<%=item._id%>" class="edit-me btn btn-secondary btn-sm mr-1">
