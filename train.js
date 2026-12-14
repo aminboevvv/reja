@@ -1,50 +1,68 @@
-//MITASK-D
+//MITASK-E
 
-const moment = require("moment");
-
-class Shop {
-  constructor(bread, noodles, coke) {
-    this.bread = bread;
-    this.noodles = noodles;
-    this.coke = coke;
-  }
-  remains() {
-    const time = moment().format("HH:mm:ss");
-    console.log(
-      `At ${time}, there are ${this.bread} breads, ${this.noodles} noodles, and ${this.coke} cokes in the shop.`,
-    );
-  }
-
-  selling(product, quantity) {
-    const time = moment().format("HH:mm:ss");
-    if (product === "bread") {
-      this.bread -= quantity;
-    } else if (product === "noodles") {
-      this.noodles -= quantity;
-    } else if (product === "coke") {
-      this.coke -= quantity;
-    }
-    console.log(`At ${time}, ${quantity} ${product} sold.`);
-  }
-
-  receive(product, quantity) {
-    const time = moment().format("HH:mm:ss");
-    if (product === "bread") {
-      this.bread += quantity;
-    } else if (product === "noodles") {
-      this.noodles += quantity;
-    } else if (product === "coke") {
-      this.coke += quantity;
-    }
-    console.log(`At ${time}, ${quantity} ${product} received`);
-  }
+function getReverse(word) {
+  const letter = word.split("");
+  letter.reverse();
+  const reversed = letter.join("");
+  return reversed;
 }
 
-const shop = new Shop(4, 5, 2);
-shop.remains();
-shop.selling("bread", 3);
-shop.receive("coke", 4);
-shop.remains();
+console.log(getReverse("institutions"));
+
+
+
+
+
+
+
+
+//MITASK-D
+
+// const moment = require("moment");
+
+// class Shop {
+//   constructor(bread, noodles, coke) {
+//     this.bread = bread;
+//     this.noodles = noodles;
+//     this.coke = coke;
+//   }
+//   remains() {
+//     const time = moment().format("HH:mm:ss");
+//     console.log(
+//       `At ${time}, there are ${this.bread} breads, ${this.noodles} noodles, and ${this.coke} cokes in the shop.`,
+//     );
+//   }
+
+//   selling(product, quantity) {
+//     const time = moment().format("HH:mm:ss");
+//     if (product === "bread") {
+//       this.bread -= quantity;
+//     } else if (product === "noodles") {
+//       this.noodles -= quantity;
+//     } else if (product === "coke") {
+//       this.coke -= quantity;
+//     }
+//     console.log(`At ${time}, ${quantity} ${product} sold.`);
+//   }
+
+//   receive(product, quantity) {
+//     const time = moment().format("HH:mm:ss");
+//     if (product === "bread") {
+//       this.bread += quantity;
+//     } else if (product === "noodles") {
+//       this.noodles += quantity;
+//     } else if (product === "coke") {
+//       this.coke += quantity;
+//     }
+//     console.log(`At ${time}, ${quantity} ${product} received`);
+//   }
+// }
+
+// const shop = new Shop(4, 5, 2);
+// shop.remains();
+// shop.selling("bread", 3);
+// shop.receive("coke", 4);
+// shop.remains();
 
 //MITASK-3 pastda
 
