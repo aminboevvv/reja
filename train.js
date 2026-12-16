@@ -1,13 +1,31 @@
-//MITASK-E
+//MITASK-F
+//bu funksiyada juft harflar || bitta so'zda ikkita harf qatnashsa ham true qaytaradi. Agar ikkalasidan hechbiri sodir bo'lmasa false qaytaradi
 
-function getReverse(word) {
-  const letter = word.split("");
-  letter.reverse();
-  const reversed = letter.join("");
-  return reversed;
+
+function hasDoubleLetter(word) {
+  for (let i = 0; i < word.length - 1; i++) {
+    if (word[i] === word[i + 1] || word.slice(i + 1).includes(word[i])) {
+      return true;
+    }
+  }
+
+  return false;
 }
 
-console.log(getReverse("institutions"));
+console.log(hasDoubleLetter("alligator")); //bu funksiyada juft harflar yoki bitta so'zda ikkita harf qatnashsa ham true qaytaradi. Agar ikkalasidan hechbiri sodir bo'lmasa false qaytaradi
+
+
+
+//MITASK-E
+
+// function getReverse(word) {
+//   const letter = word.split("");
+//   letter.reverse();
+//   const reversed = letter.join("");
+//   return reversed;
+// }
+
+// console.log(getReverse("institutions"));
 
 
 
