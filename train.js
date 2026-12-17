@@ -1,18 +1,38 @@
+// MITAS-K 
+
+// bu funksiyada so'zdagi unli harflar soni return qilinishi kerak
+
+function countVowels(harflar) {
+let count = 0;
+
+for (let harf of harflar) {
+if ("aeiou".includes(harf)) {
+count++;
+}
+}
+
+return count;
+}
+
+console.log(countVowels("australia"));
+
+
+
 //MITASK-F
 //bu funksiyada juft harflar || bitta so'zda ikkita harf qatnashsa ham true qaytaradi. Agar ikkalasidan hechbiri sodir bo'lmasa false qaytaradi
 
 
-function hasDoubleLetter(word) {
-  for (let i = 0; i < word.length - 1; i++) {
-    if (word[i] === word[i + 1] || word.slice(i + 1).includes(word[i])) {
-      return true;
-    }
-  }
+// function hasDoubleLetter(word) {
+//   for (let i = 0; i < word.length - 1; i++) {
+//     if (word[i] === word[i + 1] || word.slice(i + 1).includes(word[i])) {
+//       return true;
+//     }
+//   }
 
-  return false;
-}
+//   return false;
+// }
 
-console.log(hasDoubleLetter("alligator")); //bu funksiyada juft harflar yoki bitta so'zda ikkita harf qatnashsa ham true qaytaradi. Agar ikkalasidan hechbiri sodir bo'lmasa false qaytaradi
+// console.log(hasDoubleLetter("alligator")); //bu funksiyada juft harflar yoki bitta so'zda ikkita harf qatnashsa ham true qaytaradi. Agar ikkalasidan hechbiri sodir bo'lmasa false qaytaradi
 
 
 
