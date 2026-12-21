@@ -1,20 +1,38 @@
+// MITASK-L
+
+// bu funksiyada gapda o'rni almashtirilmagan holda so'zlar teskari yozilishi kerak
+
+
+
+function reverseSentence(gap) {
+    return   gap
+    .split(" ")
+    .map(soz  => soz.split("").reverse().join(""))
+    .join(" ")
+}
+
+
+console.log(reverseSentence("It is winter now"));
+
+
+
 // MITAS-K 
 
 // bu funksiyada so'zdagi unli harflar soni return qilinishi kerak
 
-function countVowels(harflar) {
-let count = 0;
+// function countVowels(harflar) {
+// let count = 0;
 
-for (let harf of harflar) {
-if ("aeiou".includes(harf)) {
-count++;
-}
-}
+// for (let harf of harflar) {
+// if ("aeiou".includes(harf)) {
+// count++;
+// }
+// }
 
-return count;
-}
+// return count;
+// }
 
-console.log(countVowels("australia"));
+// console.log(countVowels("australia"));
 
 
 
