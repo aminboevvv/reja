@@ -1,18 +1,30 @@
+// MITASK-M
+
+// bu function son va uning kvadratidan iborat objectni array qilib qaytarishi kerak
+
+const list = [2, 4, 6, 3, 5];
+
+const newList = list.map(ele => ({son: ele, kvadrat: ele*ele}));
+console.log("karraJadval:", newList);
+
+
+
+
+
+
 // MITASK-L
 
 // bu funksiyada gapda o'rni almashtirilmagan holda so'zlar teskari yozilishi kerak
 
+// function reverseSentence(gap) {
+//     return   gap
+//     .split(" ")
+//     .map(soz  => soz.split("").reverse().join(""))
+//     .join(" ")
+// }
 
 
-function reverseSentence(gap) {
-    return   gap
-    .split(" ")
-    .map(soz  => soz.split("").reverse().join(""))
-    .join(" ")
-}
-
-
-console.log(reverseSentence("It is winter now"));
+// console.log(reverseSentence("It is winter now"));
 
 
 
